@@ -3,7 +3,7 @@
   "version": "1.17.0",
   "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer",
   "mcpServers": {
-    "chrome-devtools": {
+    "chrome-devtools-memory": {
       "command": "npx",
       "args": [
         "chrome-devtools-mcp@1.17.0",
