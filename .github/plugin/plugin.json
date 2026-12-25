@@ -6,7 +6,8 @@
     "chrome-devtools": {
       "command": "npx",
       "args": [
-        "chrome-devtools-mcp@1.17.0"
+        "chrome-devtools-mcp@1.17.0",
+        "--memoryDebugging"
       ]
     }
   }
